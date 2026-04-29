@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+}
+
+.plane {
+  width: 400px;
+  transform: scaleX(-1); /*зеркалит*/
+  position: absolute;
+}
+
+.box {
+  width: 50px;
+  position: absolute;
+  left: 50%;
+  top: 150px;
+  display:none;
+}
+
+.box--active {
+  display:block;
+}
+
+.start {
+  margin-top:150px;
+}
